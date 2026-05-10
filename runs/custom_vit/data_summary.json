@@ -1,0 +1,15 @@
+{
+  "train": 197472,
+  "val": 21940,
+  "test": 0,
+  "train_counts": {
+    "real": 98736,
+    "spoof": 98736
+  },
+  "val_counts": {
+    "real": 10970,
+    "spoof": 10970
+
+
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "epoch": 25,
+  "stage": "phase2_full_finetune",
+  "best_f1": 0.9608949416342413,
+  "class_names": [
+    "real",
+    "spoof"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "split": "val_tta",
+  "model_name": "Hybrid",
+  "loss": null,
+  "accuracy": 0.9379165638114046,
+  "balanced_accuracy": 0.9452238511512382,
+  "precision": 0.9828228476821192,
+  "recall": 0.91874637260592,
+  "f1": 0.9497050294970503,
+  "roc_auc": 0.9877324739521858,
+  "avg_precision": 0.9929982029748183,
+  "tn": 2850,
+  "fp": 83,
+  "fn": 420,
+  "tp": 4749,
+  "specificity": 0.9717013296965564,
+  "sensitivity": 0.91874637260592
+}

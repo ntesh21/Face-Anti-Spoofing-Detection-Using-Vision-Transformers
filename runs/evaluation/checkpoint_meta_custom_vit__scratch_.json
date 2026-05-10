@@ -1,0 +1,8 @@
+{
+  "epoch": 30,
+  "best_f1": 0.9095141700404858,
+  "class_names": [
+    "real",
+    "spoof"
+  ]
+}
